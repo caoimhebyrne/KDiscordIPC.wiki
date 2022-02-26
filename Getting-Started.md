@@ -1,4 +1,3 @@
-# Getting Started
 This wiki page will guide you through all the steps involved in communicating with Discord via KDiscordIPC.
 
 Remember, KDiscordIPC attempts to implement all of the features that Discord's [GameSDK](https://discord.com/developers/docs/game-sdk/sdk-starter-guide) has, so if you have experience with that, this should be a piece of cake for you! 🍰 
