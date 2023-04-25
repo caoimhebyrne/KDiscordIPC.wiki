@@ -1,1 +1,1 @@
-Welcome to the KDiscordIPC wiki!
+Documentation coming soon 👀
